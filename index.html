@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Matteo Haddad</title> 
+
+  <meta name="viewport"
+        content="width=device-width,
+        initial-scale=1,
+        maximum-scale=1,
+        minimum-scale=1" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" type="text/css" href="default.css">
+  <link id="theme-style" rel="stylesheet" type="text/css" href="">
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="s1">
+    <div class="main-container">
+
+      <h1 class="intro-title">Hi, I'm Matteo Haddad</h1>
+
+      <div class="intro-wrapper">
+        <div class="nav-wrapper">
+          <div class="dots-wrapper">
+            <div id="dot-1" class="browser-dot"></div>
+            <div id="dot-2" class="browser-dot"></div>
+            <div id="dot-3" class="browser-dot"></div>
+          </div>
+
+          <ul id="navigation">
+            <li><a href="#contact-form">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="left-column">
+          <!-- Put your photo inside /images/profile.jpg -->
+          <img id="profile_pic" src="images/profile.jpg" alt="Profile">
+          <h5 style="text-align:center;line-height:0;">Personalize Theme</h5>
+
+          <div id="theme-options-wrapper">
+            <div class="theme-dot" data-mode="light" id="light-mode"></div>
+            <div class="theme-dot" data-mode="blue" id="blue-mode"></div>
+            <div class="theme-dot" data-mode="green" id="green-mode"></div>
+            <div class="theme-dot" data-mode="purple" id="purple-mode"></div>
+          </div>
+
+          <p id="settings-note">*Theme settings will be saved for<br>your next visit</p>
+        </div>
+
+        <div class="right-column">
+          <div id="preview-shadow">
+            <div id="preview">
+              <div id="corner-tl" class="corner"></div>
+              <div id="corner-tr" class="corner"></div>
+
+              <h3>What I Do</h3>
+              <p>I build projects and enjoy learning by building real things.</p>
+
+              <div id="corner-br" class="corner"></div>
+              <div id="corner-bl" class="corner"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="s2">
+    <div class="main-container">
+
+      <div class="about-wrapper">
+        <div class="about-me">
+          <h4>More about me</h4>
+          <p>I build new projects to learn and improve my skills.</p>
+          <p>I’m looking for opportunities and teams that excite me.</p>
+
+          <hr>
+
+          <h4>TOP EXPERTISE</h4>
+          <p>Developer focused on building clean websites & apps.
+            <a href="resume/Matteo_Haddad_CV.pdf" download>Download Resume</a>
+          </p>
+
+          <div class="skills">
+            <ul>
+              <li>HTML/CSS</li>
+              <li>JavaScript</li>
+              <li>Angular</li>
+              <li>Git/GitHub</li>
+              <li>Basic UI Design</li>
+            </ul>
+
+            <ul>
+              <li>APIs</li>
+              <li>Responsive Design</li>
+              <li>Firebase (basic)</li>
+              <li>SQL (basic)</li>
+              <li>Problem Solving</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <!-- Put your banner image in /images/social.jpg -->
+          <img id="social_img" src="images/socials.png" alt="Social">
+          <h3>Find me on social</h3>
+
+          <a target="_blank" href="https://www.linkedin.com/in/matteo-haddad-717244243">LinkedIn: matteo haddad</a>
+          <br>
+          <a target="_blank" href="https://github.com/matteohaddad">GitHub: matteohaddad</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="s1">
+    <div class="main-container">
+      <h3 style="text-align:center;">Some of my past projects</h3>
+
+      <div class="post-wrapper">
+
+        <div>
+          <div class="post">
+            <img class="thumbnail" src="images/project1.png" alt="Project 1">
+            <div class="post-preview">
+              <h6 class="post-title">Your Travel Buddy</h6>
+              <p class="post-intro">Conversational AI travel assistant that simplifies trip planning.</p>
+              <a href="project-travel-buddy.html" target="_blank">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="post">
+            <img class="thumbnail" src="images/project2.jpeg" alt="Project 2">
+            <div class="post-preview">
+              <h6 class="post-title">Hypoglycemia Ecg Classifier</h6>
+              <p class="post-intro">Recognizing early physiological signs of hypoglycemia.</p>
+              <a href="#">Read More</a>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="post">
+            <img class="thumbnail" src="images/project3.png" alt="Project 3">
+            <div class="post-preview">
+              <h6 class="post-title">Hospital Management system</h6>
+              <p class="post-intro">Short description of what you built.</p>
+              <a href="#">Read More</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="s2">
+    <div class="main-container">
+      <h3 style="text-align:center;">Get In Touch</h3>
+
+      <form id="contact-form">
+        <label>Name</label>
+        <input class="input-field" type="text" name="name">
+
+        <label>Subject</label>
+        <input class="input-field" type="text" name="subject">
+
+        <label>Email</label>
+        <input class="input-field" type="text" name="email">
+
+        <label>Message</label>
+        <textarea class="input-field" name="message"></textarea>
+
+        <input id="submit-btn" type="submit" value="Send">
+      </form>
+
+    </div>
+  </section>
+  <script type="text/javascript" src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="contact.js"></script>
+
+
+</body>
+</html>
