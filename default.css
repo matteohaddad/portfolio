@@ -359,3 +359,87 @@ h6 { font-size: 16px; }
 #submit-btn:hover{
   opacity: 0.9;
 }
+
+/* ===============================
+   Mobile fixes (Hero / Intro)
+   Put this at the END of default.css
+================================= */
+
+@media (max-width: 800px) {
+
+  /* make containers fit the screen */
+  .main-container{
+    width: 95%;
+    margin: 0 auto;
+  }
+
+  /* BIG title responsive */
+  .intro-title{
+    font-size: 48px;
+    line-height: 1.05;
+    text-align: center;
+    padding: 30px 10px 0;
+  }
+}
+
+@media (max-width: 600px) {
+
+  /* stack left + right columns */
+  .intro-wrapper{
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    grid-template-areas:
+      "nav-wrapper"
+      "left-column"
+      "right-column";
+    gap: 20px;
+  }
+
+  .nav-wrapper{
+    grid-area: nav-wrapper;
+  }
+  .left-column{
+    grid-area: left-column;
+    padding: 20px 0;
+  }
+  .right-column{
+    grid-area: right-column;
+    padding: 0 0 20px;
+  }
+
+  /* profile pic size */
+  #profile_pic{
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+  }
+
+  /* theme dots wrap nicely */
+  #theme-options-wrapper{
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  /* preview should not “float” or squeeze */
+  #preview-shadow{
+    width: 100%;
+  }
+  #preview{
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+
+  /* tighten the browser bar look */
+  .dots-wrapper{
+    margin-left: 10px;
+  }
+
+  /* avoid horizontal scrolling */
+  body{
+    overflow-x: hidden;
+  }
+}
+
